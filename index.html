@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YUMMY</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav id="sideNav" class="side-nav">
+        <div class="black-side">
+            <ul class="nav-links">
+                <li>Search</li>
+                <li>Categories</li>
+                <li>Area</li>
+                <li>Ingredients</li>
+                <li>Contact Us</li>
+            </ul>
+
+            <div class="nav-footer">
+                <div class="social">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                </div>
+                <p>Copyright © 2019 All Rights Reserved.</p>
+            </div>
+        </div>
+
+        <div class="white-side">
+            <img src="imgweather1 (4).png" class="logo">
+
+            <i id="menuIcon" class="fa-solid fa-bars fs-3"></i>
+
+            <i class="fa-solid fa-share-nodes share-icon"></i>
+        </div>
+    </nav>
+
+
+    <div id="homePage">
+        <div class="container">
+            <div id="mealsRow" class="row"></div>
+        </div>
+    </div>
+
+    <div id="detailsPage" class="d-none">
+        <div id="detailsContent"></div>
+    </div>
+
+    <div id="searchSection" class="d-none container mt-3">
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <input type="text" id="searchByName" class="form-control" placeholder="Search By Name">
+            </div>
+            <div class="col-md-6">
+                <input type="text" id="searchByLetter" class="form-control" maxlength="1" placeholder="Search By First Letter">
+            </div>
+        </div>
+        <div id="searchResults" class="row mt-3"></div>
+    </div>
+    <div id="categoriesSection" class="d-none container mt-4">
+
+        <div class="row" id="categoriesResults"></div>
+
+    </div>
+
+    <div id="areaSection" class="d-none container mt-3"></div>
+    <div id="ingredientsSection" class="d-none container mt-3"></div>
+    <div id="contactSection" class="d-none container mt-4 w-70">
+        <form id="contactForm">
+            <div class="row g-3">
+                <div class="col-12 col-md-6">
+                    <input type="text" id="name" class="form-control small-input" placeholder="Name">
+                </div>
+                <div class="col-12 col-md-6">
+                    <input type="email" id="email" class="form-control small-input" placeholder="Email">
+                </div>
+                <div class="col-12 col-md-6">
+                    <input type="text" id="number" class="form-control small-input" placeholder="Phone Number">
+                </div>
+                <div class="col-12 col-md-6">
+                    <input type="number" id="age" class="form-control small-input" placeholder="Age">
+                </div>
+                <div class="col-12 col-md-6">
+                    <input type="password" id="password" class="form-control small-input" placeholder="Password">
+                </div>
+                <div class="col-12 col-md-6">
+                    <input type="password" id="repassword" class="form-control small-input" placeholder="Re-Password">
+                </div>
+                <div class="col-12">
+                    <button type="submit" class="mt-2 w-25">Submit</button>
+                </div>
+            </div>
+            <div id="message" class="mt-2"></div>
+        </form>
+    </div>
+
+    <div id="message" class="mt-2"></div>
+    </form>
+    </div>
+    <div class="spinner-container">
+
+        <div class="sk-chase">
+            <div class="sk-chase-dot"></div>
+            <div class="sk-chase-dot"></div>
+            <div class="sk-chase-dot"></div>
+            <div class="sk-chase-dot"></div>
+            <div class="sk-chase-dot"></div>
+            <div class="sk-chase-dot"></div>
+        </div>
+    </div>
+
+    <script src="js/ui.js"></script>
+    <script src="js/details.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/crud.js"></script>
+
+
+</body>
+
+</html>
